@@ -1,0 +1,13 @@
+{
+  "_comment": "Template for .mcp.json — copy to .mcp.json in your project root and fill in your own workspace URL and API key. The harness REQUIRES a running Kagura Memory Cloud MCP server because the Planner recalls past runs and the Evaluator runs the promotion test against prior troubleshooting memories. See https://github.com/kagura-ai/memory-cloud for self-hosting instructions.",
+  "mcpServers": {
+    "kagura-memory": {
+      "_comment": "Self-hosted Kagura Memory Cloud. See https://github.com/kagura-ai/memory-cloud for setup. Replace the URL and token below with values from your own instance.",
+      "type": "http",
+      "url": "http://localhost:8080/mcp/w/YOUR_WORKSPACE_ID",
+      "headers": {
+        "Authorization": "Bearer YOUR_KAGURA_API_KEY"
+      }
+    }
+  }
+}

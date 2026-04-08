@@ -1,0 +1,35 @@
+# Local MCP credentials — never commit
+.mcp.json
+*.local.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Node (if you add a docs site later)
+node_modules/
+.next/
+dist/
+build/
+
+# Claude Code local state
+.claude/local/
+
+# Harness run cache (out-of-tree by design but block any accidental in-repo cache)
+.cache/

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "claude-harness-loop",
+  "description": "Memory-backed Planner / Evaluator / Generator harness for Claude Code — turns a GitHub issue into a reviewed PR through a frozen contract and gated subagents",
+  "owner": {
+    "name": "Fumikazu Kiyota",
+    "email": "fumikazu.kiyota@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "claude-harness-loop",
+      "source": "./",
+      "version": "0.1.0",
+      "category": "development-automation"
+    }
+  ]
+}

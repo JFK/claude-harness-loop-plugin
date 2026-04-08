@@ -1,0 +1,26 @@
+{
+  "name": "claude-harness-loop",
+  "version": "0.1.0",
+  "description": "Planner / Evaluator / Generator harness for Claude Code — drives development end-to-end from a GitHub issue through gated review and PR creation, with memory-backed recall for compounding value across runs",
+  "author": {
+    "name": "Fumikazu Kiyota",
+    "url": "https://github.com/JFK"
+  },
+  "repository": "https://github.com/JFK/claude-harness-loop-plugin",
+  "license": "MIT",
+  "keywords": [
+    "harness",
+    "planner-generator-evaluator",
+    "development-automation",
+    "ci",
+    "code-review",
+    "memory-backed",
+    "contract-testing",
+    "agent-orchestration",
+    "issue-to-pr",
+    "subagent"
+  ],
+  "commands": ["./commands/"],
+  "agents": ["./agents/"],
+  "rules": ["./rules/"]
+}

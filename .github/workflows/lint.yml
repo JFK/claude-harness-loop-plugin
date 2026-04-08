@@ -1,0 +1,25 @@
+name: lint
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  audit:
+    name: Harness audit + contract lint
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run harness contract lint
+        run: python3 scripts/harness_contract_lint.py --schema
+
+      - name: Run harness meta-consistency audit
+        run: python3 scripts/harness_audit.py
